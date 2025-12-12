@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>HUD Violet Ring</title>
+</head>
+<body>
+  <div id="hud">
+    <!-- Item template: data-key correspond à la clé envoyée par client.lua -->
+    <div class="hud-item" data-key="health" aria-label="Santé">
+      <svg class="ring" viewBox="0 0 100 100">
+        <circle class="bg" cx="50" cy="50" r="42"></circle>
+        <circle class="progress" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="0"></circle>
+      </svg>
+      <div class="icon-wrap">
+        <!-- inline SVG heart -->
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.4-4.9-9.6-8.1C.6 8.8 4.2 4 8.9 5.6 10.6 6.2 12 8 12 8s1.4-1.8 3.1-2.4C19.8 4 23.4 8.8 21.6 12.9 19.4 16.1 12 21 12 21z"/></svg>
+      </div>
+    </div>
+
+    <div class="hud-item" data-key="armor" aria-label="Armure">
+      <svg class="ring" viewBox="0 0 100 100">
+        <circle class="bg" cx="50" cy="50" r="42"></circle>
+        <circle class="progress" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="0"></circle>
+      </svg>
+      <div class="icon-wrap">
+        <!-- shield -->
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2l7 3v5c0 5-3.7 9.7-7 12-3.3-2.3-7-7-7-12V5l7-3z"/></svg>
+      </div>
+    </div>
+
+    <div class="hud-item" data-key="food" aria-label="Faim">
+      <svg class="ring" viewBox="0 0 100 100">
+        <circle class="bg" cx="50" cy="50" r="42"></circle>
+        <circle class="progress" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="0"></circle>
+      </svg>
+      <div class="icon-wrap">
+        <!-- burger -->
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 11c1-3 7-3 8-3s7 0 8 3v5H4v-5zM3 18h18v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-1z"/></svg>
+      </div>
+    </div>
+
+    <div class="hud-item" data-key="water" aria-label="Soif">
+      <svg class="ring" viewBox="0 0 100 100">
+        <circle class="bg" cx="50" cy="50" r="42"></circle>
+        <circle class="progress" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="0"></circle>
+      </svg>
+      <div class="icon-wrap">
+        <!-- bottle/water -->
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2v1h4v7c0 1.5-.6 2.8-1.6 3.8L14 21H10l-4.4-4.2C4.6 14.8 4 13.5 4 12V5h4V4c0-1.1.9-2 2-2h2z"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
